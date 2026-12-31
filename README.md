@@ -29,16 +29,16 @@
 
 <br/>
 
-### 👨‍💻 About Me
+### <img src="https://api.iconify.design/lucide/user-round.svg?color=%2358a6ff" width="20" align="center" /> About Me
 
-- 🎓 **4th Year BSIT Student** based in the Philippines, focused on full-stack web engineering, mobile apps, and AI-assisted workflows.
-- 🚀 **24+ Projects Built** across LGU digital governance, offline-first Android device management, automation suites, and cloud security.
-- 💡 Passionate about **clean UI/UX design systems**, smooth motion interfaces, and zero-cost/high-efficiency cloud architectures.
-- 📬 Reach me at **gasang143x@gmail.com** or book a call via **[jamesgportfolio.dev](https://www.jamesgportfolio.dev/)**.
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%2358a6ff" width="16" align="center" /> **4th Year BSIT Student** based in the Philippines, focused on full-stack web engineering, mobile apps, and AI-assisted workflows.
+- <img src="https://api.iconify.design/lucide/rocket.svg?color=%2358a6ff" width="16" align="center" /> **24+ Projects Built** across LGU digital governance, offline-first Android device management, automation suites, and cloud security.
+- <img src="https://api.iconify.design/lucide/layers.svg?color=%2358a6ff" width="16" align="center" /> Passionate about **clean UI/UX design systems**, smooth motion interfaces, and zero-cost/high-efficiency cloud architectures.
+- <img src="https://api.iconify.design/lucide/mail.svg?color=%2358a6ff" width="16" align="center" /> Reach me at **gasang143x@gmail.com** or book a call via **[jamesgportfolio.dev](https://www.jamesgportfolio.dev/)**.
 
 ---
 
-### 🧰 Daily Drivers & Tech Stack
+### <img src="https://api.iconify.design/lucide/wrench.svg?color=%2358a6ff" width="20" align="center" /> Daily Drivers & Tech Stack
 
 **Frontend & UI/UX**  
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -59,7 +59,7 @@
 
 ---
 
-### 🚀 Featured Flagship Projects
+### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2358a6ff" width="20" align="center" /> Featured Flagship Projects
 
 | Project | Description | Core Stack |
 | :--- | :--- | :--- |
@@ -71,12 +71,12 @@
 
 ---
 
-### 📊 GitHub Analytics
+### <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%2358a6ff" width="20" align="center" /> GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=jims062702&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="James's GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jims062702&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=jims062702&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="James's GitHub Stats" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=jims062702&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 
 <br/>
 
